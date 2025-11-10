@@ -1,0 +1,1 @@
+Place your compiled APK here named exactly 'BatteryGuardian.apk'. It will be served from /BatteryGuardian.apk.
